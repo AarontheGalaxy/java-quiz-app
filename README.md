@@ -35,3 +35,7 @@ java -cp out Main
 ```
 
 The `results/` folder is created automatically on the first finished quiz.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
